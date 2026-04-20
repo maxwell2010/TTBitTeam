@@ -1,2 +1,3 @@
 # TTBitTeam
-Trading Terminal for exchange BitTeam
+
+Binary releases only.
